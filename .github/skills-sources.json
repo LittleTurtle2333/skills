@@ -13,6 +13,48 @@
       "target_subdir": "skills/weapp-vite"
     },
     {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "packages/weapp-vite/skills/weapp-vite-best-practices",
+      "target_subdir": "skills/weapp-vite/weapp-vite-best-practices"
+    },
+    {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "packages/weapp-vite/skills/weapp-vite-vue-sfc-best-practices",
+      "target_subdir": "skills/weapp-vite/weapp-vite-vue-sfc-best-practices"
+    },
+    {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "packages-runtime/wevu/skills/wevu-best-practices",
+      "target_subdir": "skills/weapp-vite/wevu-best-practices"
+    },
+    {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "packages-runtime/react/skills/weapp-vite-react-best-practices",
+      "target_subdir": "skills/weapp-vite/weapp-vite-react-best-practices"
+    },
+    {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "packages-runtime/json-render/skills/wevu-json-render-best-practices",
+      "target_subdir": "skills/weapp-vite/wevu-json-render-best-practices"
+    },
+    {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "packages-runtime/a2ui/skills/wevu-a2ui-best-practices",
+      "target_subdir": "skills/weapp-vite/wevu-a2ui-best-practices"
+    },
+    {
+      "repo": "weapp-vite/weapp-vite",
+      "ref": "main",
+      "source_path": "mpcore/packages/test/skills/mpcore-test",
+      "target_subdir": "skills/weapp-vite/mpcore-test"
+    },
+    {
       "repo": "microsoft/playwright-cli",
       "ref": "main",
       "source_path": "skills",
